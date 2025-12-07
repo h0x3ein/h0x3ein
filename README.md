@@ -1,14 +1,12 @@
 <!-- Profile README — DevSecOps / Cloud Security -->
 
-<h1 align="center">Hi, I'm <YOUR_NAME> 👋</h1>
+<h1 align="center">Hi, I'm Hossein Jafari 👋</h1>
 <p align="center">
   DevSecOps Engineer @ <b>Nobitex</b> • Kubernetes Security • CI/CD Security • Terraform & GCP • Go (learning)
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/USERNAME/">LinkedIn</a> •
-  <a href="https://twitter.com/USERNAME">X/Twitter</a> •
-  <a href="mailto:YOURMAIL@example.com">Email</a>
+  <a href="https://www.linkedin.com/in/hosseinjafarii/">LinkedIn</a> •
 </p>
 
 ---
@@ -47,13 +45,6 @@
 
 ---
 
-## 📈 GitHub Stats (optional)
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact" />
-</p>
-
----
 
 ## 🤝 Collaboration
 If you’re building secure platforms or need help with CI/CD security, Kubernetes hardening, or IaC guardrails — feel free to reach out.
